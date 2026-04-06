@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "entityid",
+  "version": "${version}",
+  "name": "EntityID",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "Apache-2.0",
+  "icon": "assets/entityid/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "top.Future.tps.entityid.client.EntityidClient"
+    ],
+    "main": [
+      "top.Future.tps.entityid.Entityid"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
